@@ -1,4 +1,4 @@
-# 🖥️ PCBuilder Pro
+﻿# 🖥️ PCBuilder Pro
 
 **Configurador inteligente de PCs con recomendaciones personalizadas**
 
@@ -69,7 +69,7 @@ Cada configuración incluye:
 
 ## 🌐 Demo en Vivo
 
-👉 **[Ver Demo](https://alvite24.github.io/pcbuilder-pro)** *(Una vez publicado)*
+👉 **[Ver Demo](https://alvite24.github.io/Proyecto-fin-de-curso-Pruebas/)** *(Una vez publicado)*
 
 ---
 
@@ -179,3 +179,4 @@ Si este proyecto te ha sido útil, ¡dale una estrella! ⭐
 <div align="center">
   <strong>Hecho con ❤️ para la comunidad de PC builders</strong>
 </div>
+
